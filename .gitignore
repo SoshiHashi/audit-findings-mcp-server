@@ -1,0 +1,16 @@
+# Python 仮想環境
+.venv/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+
+# 環境変数（APIキー等の秘密情報）
+.env
+
+# macOS
+.DS_Store
+
+# 実データのDB（sample.db はダミーのため例外的に含める）
+*.db
+!sample.db
